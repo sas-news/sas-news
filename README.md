@@ -36,7 +36,6 @@ dアニメストアのOPとEDだけを連続再生するブラウザ拡張機能
 - [Shinbun](https://github.com/sas-news/shinbun): 記事を渡すと、日本の新聞の紙面に組んでPDFにするツール([デモ](https://sas-news.github.io/shinbun/))
 - [SAS-Watch](https://github.com/sas-news/SAS-Watch): ESP32-S3で動く自作スマートウォッチ
 - [Wikipedia Soccer](https://github.com/sas-news/Wikipedia-Soccer): 別々のゴール記事を目指す2人対戦ゲーム([遊ぶ](https://wiki-soccer.sasnews.dev))
-- [EV3 × Muse Gadget](https://github.com/sas-news/ev3-muse-gadget): LEGO EV3をMetaのMuse Gadgetにするもの
 
 ## 推し
 
